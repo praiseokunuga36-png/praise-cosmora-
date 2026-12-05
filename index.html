@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PRAISE COSMORA | Explore Beyond</title>
+<meta name="description" content="A worldwide educational and scientific research platform. Discover the universe, explore science and expand your knowledge.">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Arial, sans-serif;
+  background: #050817;
+  color: white;
+  line-height: 1.6;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  background: #080e20;
+  border-bottom: 1px solid #243052;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: bold;
+  color: #66d9ff;
+  letter-spacing: 1px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+nav a:hover { color: #66d9ff; }
+
+.hero {
+  min-height: 570px;
+  padding: 110px 8%;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at 50% 35%, #263c79 0%, #101936 35%, #050817 75%);
+}
+
+.tag {
+  color: #75dcff;
+  letter-spacing: 4px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 8vw, 75px);
+  line-height: 1.15;
+  margin: 25px 0;
+}
+
+.hero h1 span { color: #70dfff; }
+
+.hero p {
+  max-width: 650px;
+  margin: 0 auto 30px;
+  color: #c4cee5;
+  font-size: 17px;
+}
+
+.btn {
+  display: inline-block;
+  background: #168dc1;
+  color: white;
+  padding: 13px 27px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 7px;
+}
+
+.btn:hover { background: #08638e; }
+
+.outline {
+  background: transparent;
+  border: 1px solid #70dfff;
+}
+
+section { padding: 75px 8%; }
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-title h2 {
+  font-size: 32px;
+  color: #70dfff;
+  margin-bottom: 10px;
+}
+
+.section-title p { color: #aebbd5; }
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: #101b35;
+  padding: 28px;
+  border: 1px solid #25375e;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+  border-color: #70dfff;
+}
+
+.card .symbol {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  color: #70dfff;
+  margin-bottom: 12px;
+}
+
+.card p { color: #bac6dd; font-size: 14px; }
+
+.about {
+  background: #0b1329;
+  text-align: center;
+}
+
+.about p {
+  max-width: 750px;
+  margin: auto;
+  color: #c2cce0;
+}
+
+.join {
+  text-align: center;
+  background: radial-gradient(circle, #142b54, #050817);
+}
+
+footer {
+  text-align: center;
+  background: #080e20;
+  padding: 30px 15px;
+  color: #9baac5;
+  border-top: 1px solid #243052;
+}
+
+footer strong { color: #70dfff; }
+
+@media(max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  nav a { margin: 0; font-size: 12px; }
+
+  .hero { padding: 90px 6%; }
+  section { padding: 60px 6%; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">✦ PRAISE COSMORA</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#discover">Discover</a>
+    <a href="#about">About</a>
+    <a href="#learning">Learning</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="tag">KNOWLEDGE • DISCOVERY • INNOVATION</div>
+
+  <h1>EXPLORE BEYOND<br><span>THE KNOWN.</span></h1>
+
+  <p>
+    Welcome to PRAISE COSMORA — a world of science,
+    research, education and extraordinary discoveries.
+    Question everything. Explore anything. Discover more.
+  </p>
+
+  <a href="#discover" class="btn">START EXPLORING</a>
+  <a href="#about" class="btn outline">DISCOVER OUR MISSION</a>
+</section>
+
+<section id="discover">
+  <div class="section-title">
+    <h2>ENTER THE WORLD OF DISCOVERY</h2>
+    <p>There is always something new to discover.</p>
+  </div>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="symbol">🌌</div>
+      <h3>ASTRONOMY</h3>
+      <p>Explore galaxies, black holes, planets, stars and the mysteries of our universe.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🧬</div>
+      <h3>BIOLOGY</h3>
+      <p>Discover living organisms, human biology, genetics and the wonders of life.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">⚛️</div>
+      <h3>PHYSICS</h3>
+      <p>Understand matter, energy, motion, time and the laws governing nature.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🧪</div>
+      <h3>CHEMISTRY</h3>
+      <p>Explore elements, chemical reactions, molecules and the science of materials.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🚀</div>
+      <h3>SPACE EXPLORATION</h3>
+      <p>Discover space missions, astronauts, rockets and humanity's journey beyond Earth.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🔬</div>
+      <h3>SCIENTIFIC RESEARCH</h3>
+      <p>Explore scientific questions, experiments, inventions and remarkable discoveries.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="section-title">
+    <h2>ABOUT PRAISE COSMORA</h2>
+  </div>
+
+  <p>
+    PRAISE COSMORA is an educational and scientific
+    platform created to make knowledge accessible to
+    people around the world. Our vision is to encourage
+    curiosity, inspire research and make learning an
+    exciting journey for everyone.
+  </p>
+</section>
+
+<section id="learning">
+  <div class="section-title">
+    <h2>THE LEARNING CENTRE</h2>
+    <p>A new world of knowledge is waiting for you.</p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="symbol">📚</div>
+      <h3>ONLINE CLASSES</h3>
+      <p>Our future learning centre will bring educational classes to learners worldwide.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🎥</div>
+      <h3>VIDEO LESSONS</h3>
+      <p>Learn through engaging educational videos and scientific explanations.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">💡</div>
+      <h3>IDEAS & DISCUSSIONS</h3>
+      <p>Share questions, exchange ideas and explore fascinating scientific topics.</p>
+    </div>
+  </div>
+</section>
+
+<section class="join">
+  <div class="section-title">
+    <h2>THE UNIVERSE IS WAITING.</h2>
+    <p>Your journey of discovery starts here.</p>
+    <a href="#discover" class="btn">EXPLORE COSMORA</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <strong>PRAISE COSMORA</strong>
+  <p>Exploring Knowledge. Expanding Possibilities.</p>
+  <p>© 2026 PRAISE COSMORA. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
